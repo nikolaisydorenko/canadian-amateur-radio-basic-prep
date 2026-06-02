@@ -1,0 +1,15 @@
+# Personal study progress — keep this private to each clone
+stats.json
+
+# Python noise
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor noise
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
